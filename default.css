@@ -1,0 +1,473 @@
+/* 
+:kleuren {
+  --burntSienna: rgb(204, 134, 112);
+  --eerieBlack: rgb(24, 24, 24);
+  --eerieGray: rgb(31, 31, 31);
+  --Timberwolf: rgb(211, 211, 211);
+} */ */
+style
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+@media (max-width: 991px) {
+  body {
+    padding-top: 96px; /* mobile navbar is hoger */
+  }
+}
+
+
+.background{
+  background: rgb(31,31,31);
+}
+
+.codeTekst{
+  font-family: "Google Sans Code", sans-serif;
+}
+
+.navbarCustom{
+  font-family: "Google Sans Code", sans-serif;
+  background-color: rgba(31, 31, 31, 0.75);
+  backdrop-filter: blur(6px);             
+}
+
+.tekstBlauw {
+color: rgb(59,131,189);
+}
+
+.tekstWit {
+color: rgb(211,211,211);
+}
+
+.tekstSienna{
+  color: rgb(204,134,112);
+}
+
+.nav-item {
+  position: relative;
+  padding: 0 1.5rem; 
+}
+
+.navbarCustom .nav-link,
+.navbarCustom .navbar-brand {
+  color: rgb(211,211,211);
+}
+
+.navbarCustom .nav-link:hover {
+  color: rgb(204,134,112); 
+}
+
+.navbarCustom .dropdown-menu {
+  background-color: rgba(31,31,31,0.95);
+  border: none;
+}
+
+.navbarCustom .dropdown-item {
+  color: rgb(211,211,211);
+}
+
+.navbarCustom .dropdown-item:hover {
+  background-color: rgba(204,134,112,0.15);
+  color: rgb(204,134,112);
+}
+
+.navbarCustom .navbar-toggler i {
+  color: rgb(211, 211, 211);
+  font-size: 1.5rem;
+}
+
+.accentSienna {
+  color: rgb(204,134,112);
+}
+
+.hero-section {
+  min-height: 100vh;
+  background: rgb(31,31,31);
+  padding: 4rem 0;
+}
+
+.hero-title {
+  font-family: "Google Sans Code", sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  color: rgb(59,131,189);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.hero-title2 {
+  font-family: "Google Sans Code", sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  color: rgb(59,131,189);
+  margin-inline: auto;
+  text-align: center;
+}
+
+
+@media (min-width: 992px) {
+  .hero-title {
+    max-width: none;      
+    margin-inline: 0;     
+    text-align: left;     
+  }
+}
+
+.textPoppins {
+  font-family: "Google Sans", sans-serif;
+  max-width: 520px;
+  margin: 1.5rem 0;
+  font-size: 1.1rem;
+  margin-inline: auto;
+  text-align: center;
+  color: rgb(211,211,211);
+}
+
+
+
+@media (min-width: 992px) {
+  .textPoppins {
+    max-width: none;      
+    margin-inline: 0;     
+    text-align: left;     
+  }
+}
+
+.hero-btn {
+  border-radius: 50px;
+  padding: 0.75rem 1.75rem;
+}
+
+
+.hero-illustration {
+    width: 100%; 
+    object-fit: contain;
+    margin-left: 0; 
+}
+
+@media (min-width: 992px) {
+  .hero-illustration {
+    width: 110%;
+    max-width: none;
+  }
+}
+
+.btn-sienna {
+  background-color: rgb(204,134,112) !important;
+  color: rgb(211,211,211) !important ;
+  font-family: "Google Sans Code", sans-serif ;
+  border: none;
+}
+
+.btn-sienna:hover {
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+.social-link {
+    color: rgb(211, 211, 211);
+    font-size: 1.5rem;
+    margin-left: 15px; 
+    text-decoration: none;
+}
+
+
+.social-link:hover {
+    color: rgb(204,134,112)
+}
+
+.knopBoven {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 48px;
+  height: 48px;
+  background-color: rgb(204,134,112);
+  color: rgb(31,31,31);
+  font-size: 1.5rem;
+  text-align: center;
+  line-height: 48px;
+  border-radius: 50%;
+}
+
+.knopBoven:hover {
+  opacity: 1;
+  transform: translateY(-4px);
+  color: rgb(211, 211, 211);
+}
+
+
+.customModal {
+  background: rgba(31, 31, 31, 0.85) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(204, 134, 112, 0.35);
+  border-radius: 1rem;
+  color: rgb(211, 211, 211);
+}
+
+
+.customModal .modal-title {
+  font-family: "Google Sans Code", sans-serif;
+  color: rgb(59,131,189);
+}
+
+
+.customModal label {
+  font-family: "Google Sans Code", sans-serif;
+  color: rgb(204,134,112);
+}
+
+
+.customModal .form-control {
+  background-color: rgba(0,0,0,0.4);
+  border: 1px solid rgba(204,134,112,0.3);
+  color: rgb(211,211,211);
+}
+
+
+.customModal .modal-header,
+.customModal .modal-footer {
+  background: transparent;
+  border-color: rgba(204, 134, 112, 0.2);
+}
+
+
+.customModal .btn-close {
+  filter: invert(1) grayscale(100%);
+}
+
+.btn-close:hover {
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+.customModal .form-control::placeholder {
+  font-family: "Poppins", sans-serif;
+  color: rgba(211, 211, 211, 0.65);
+  font-size: 0.75rem;
+}
+
+.contact-btn {
+  width: 100%;
+  padding: 0.9rem 1.25rem;
+}
+
+
+
+.hobby-section{
+  background: rgb(31,31,31);
+}
+
+
+.hobby-card{
+  background: rgba(31,31,31,0.65);
+
+  border-radius: 1.25rem;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 2rem;
+}
+
+
+.hobby-text{
+  max-height: 65vh;
+  overflow: auto;                
+  padding-right: 0.5rem;        
+}
+
+.hobby-text p{
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+
+.carousel-frame{
+  background: rgba(31,31,31,0.35);
+  border: 1px solid rgba(59,131,189,0.25);
+  border-radius: 1.25rem;
+  overflow: hidden;              
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+
+.carousel .carousel-item img{
+  height: 600px;               
+  object-fit: cover;
+}
+
+
+.carousel-caption{
+  background: rgba(31,31,31,0.65);
+  border: 1px solid rgba(204,134,112,0.2);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  backdrop-filter: blur(8px);
+}
+
+
+.carousel-caption h5{
+  font-family: "Google Sans Code", sans-serif;
+  color: rgb(59,131,189);
+  margin-bottom: .25rem;
+}
+
+.carousel-caption p{
+  font-family: "Poppins", sans-serif;
+  color: rgb(211,211,211);
+  margin: 0;
+}
+
+@media (max-width: 991px){
+  .carousel .carousel-item img{
+    height: 320px;
+  }
+  .hobby-text{
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+
+.cv-page{
+  padding-top: 80px;
+}
+
+
+.panel-glass{
+  background: rgba(31,31,31,0.65);
+  border-radius: 1.25rem;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 2rem;
+}
+
+
+.panel-glass .accordion-item{
+  background: transparent;
+  border: 0;
+  border-top: 1px solid rgba(204,134,112,0.15);
+}
+
+.panel-glass .accordion-item:first-child{
+  border-top: 0;
+}
+
+.panel-glass .accordion-button{
+  background: transparent;
+  color: rgb(211,211,211);
+  font-family: "Google Sans Code", sans-serif;
+  padding: 1rem 0;
+}
+
+.panel-glass .accordion-button:not(.collapsed){
+  color: rgb(59,131,189);
+  box-shadow: none;
+}
+
+.panel-glass .accordion-button:focus{
+  box-shadow: none;
+}
+
+.panel-glass .accordion-button::after{
+  filter: invert(1) opacity(0.8);
+}
+
+.panel-glass .accordion-body{
+  color: rgb(211,211,211);
+  padding: 0 0 1rem 0;
+}
+
+.cv-year{
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  color: rgba(211,211,211,0.65);
+}
+
+
+.skill-head{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: .5rem;
+}
+
+.skill-name{
+  font-family: "Google Sans Code", sans-serif;
+  color: rgb(211,211,211);
+}
+
+.skill-level{
+  font-family: "Poppins", sans-serif;
+  color: rgba(211,211,211,0.65);
+  font-size: 0.9rem;
+}
+
+.skill-bar{
+  height: 10px;
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(204,134,112,0.2);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.skill-bar span{
+  display: block;
+  height: 100%;
+  background: rgba(204,134,112,0.85);
+}
+
+
+.skill-tags .tag{
+  display: inline-block;
+  font-family: "Google Sans Code", sans-serif;
+  font-size: .85rem;
+  color: rgb(211,211,211);
+  border: 1px solid rgba(59,131,189,0.25);
+  background: rgba(59,131,189,0.08);
+  border-radius: 999px;
+  padding: .35rem .75rem;
+  margin: .25rem .25rem 0 0;
+}
+
+
+.accordion-button{
+  align-items: flex-start;     
+  gap: 1rem;
+}
+
+
+.accordion-button .acc-title{
+  flex: 1 1 auto;
+  min-width: 0;               
+  white-space: normal;       
+}
+
+
+.accordion-button .cv-comp{
+  flex: 0 0 auto;
+  white-space: nowrap;
+  margin-left: auto;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  color: rgba(211,211,211,0.65);
+}
+
+.construction-page {
+  min-height: calc(100vh - 80px); 
+  padding-top: 80px;            
+}
+
+.construction-box {
+  background: rgba(31,31,31,0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(204,134,112,0.3);
+  border-radius: 1.5rem;
+  padding: 4rem 3rem;
+}
+
